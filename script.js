@@ -146,7 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // CROSSREF: ACADEMIC PUBLICATIONS
   async function searchCrossref(query, author) {
-    const params = new URLSearchParams({ rows: "10" });
+    const params = new URLSearchParams({ rows: "50" });
 
     if (query) params.set("query", query);
     if (author) params.set("query.author", author);
@@ -217,7 +217,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // OPEN LIBRARY: BOOKS AND BOOK COVERS
   async function searchBooks(query, author) {
     const params = new URLSearchParams({
-      limit: "10",
+      limit: "50",
       fields: "key,title,author_name,first_publish_year,cover_i,edition_count"
     });
 
@@ -297,7 +297,7 @@ document.addEventListener("DOMContentLoaded", () => {
       generator: "search",
       gsrsearch: `filetype:bitmap ${searchTerm}`,
       gsrnamespace: "6",
-      gsrlimit: "10",
+      gsrlimit: "50",
       prop: "imageinfo",
       iiprop: "url|extmetadata",
       iiurlwidth: "400",
